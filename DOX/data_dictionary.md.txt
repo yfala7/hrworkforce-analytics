@@ -1,0 +1,33 @@
+Column	Type	Meaning
+employee_id	INT (key)	Unique anonymised employee number
+age	INT	Age in years
+attrition	TEXT	Yes = left, No = stayed
+business_travel	TEXT	Non-Travel, Travel_Rarely, Travel_Frequently
+daily_rate, hourly_rate, monthly_rate	INT	Billing or pay rate fields (meaning is unclear in the source, so use monthly_income for salary analysis)
+department	TEXT	Sales, Research & Development, Human Resources
+distance_from_home	INT	Distance from home to work
+education	INT	1 Below College, 2 College, 3 Bachelor, 4 Master, 5 Doctor
+education_field	TEXT	Field of study
+environment_satisfaction	INT	1 Low, 2 Medium, 3 High, 4 Very High
+gender	TEXT	Male, Female
+job_involvement	INT	1 Low to 4 Very High
+job_level	INT	1 to 5 (seniority)
+job_role	TEXT	9 roles
+job_satisfaction	INT	1 Low to 4 Very High
+marital_status	TEXT	Single, Married, Divorced
+monthly_income	INT	Monthly salary
+num_companies_worked	INT	Number of previous employers
+overtime	TEXT	Yes, No
+percent_salary_hike	INT	Last salary increase, in %
+performance_rating	INT	3 Excellent, 4 Outstanding (only these two values appear)
+relationship_satisfaction	INT	1 Low to 4 Very High
+stock_option_level	INT	0 to 3
+total_working_years	INT	Total career experience
+training_times_last_year	INT	Trainings attended last year
+work_life_balance	INT	1 Bad, 2 Good, 3 Better, 4 Best
+years_at_company	INT	Tenure at this company
+years_in_current_role	INT	Years in current role
+years_since_last_promotion	INT	Years since last promotion
+years_with_curr_manager	INT	Years with current manager
+
+Removed columns: EmployeeCount, Over18 and StandardHours (the same value in every row). Missing fields: hire date and exit date.
